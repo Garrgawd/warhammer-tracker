@@ -9,16 +9,41 @@ No priorities set. Add rows to priorities.csv.
 
 | State | Units | Models |
 |---|---:|---:|
-| Unbuilt | 0 | 0 |
-| Built | 0 | 0 |
-| Primed | 0 | 0 |
-| Painted | 0 | 0 |
-| Not set | 0 | 0 |
-| **Total** | **0** | **0** |
+| Unbuilt | 71 | 326 |
+| Built | 8 | 48 |
+| Primed | 13 | 63 |
+| Painted | 5 | 17 |
+| Not set | 5 | 16 |
+| **Total** | **102** | **470** |
 
 ## By army
 
 | Game | Army | Unbuilt | Built | Primed | Painted | Not set | Models |
 |---|---|---:|---:|---:|---:|---:|---:|
+| 40k | [Orks (main army)](armies/40k/orks.md) | 39 | 0 | 0 | 2 | 0 | 41 |
+| 40k | [Aeldari](armies/40k/aeldari.md) | 33 | 0 | 0 | 0 | 0 | 33 |
+| 40k | [Astra Militarum](armies/40k/astra-militarum.md) | 22 | 0 | 0 | 0 | 0 | 22 |
+| 40k | [Chaos Daemons](armies/40k/chaos-daemons.md) | 0 | 0 | 0 | 0 | 0 | 0 |
+| 40k | [Chaos Knights](armies/40k/chaos-knights.md) | 0 | 0 | 0 | 0 | 0 | 0 |
+| 40k | [Chaos Space Marines](armies/40k/chaos-space-marines.md) | 23 | 0 | 0 | 0 | 0 | 23 |
+| 40k | [Death Guard](armies/40k/death-guard.md) | 0 | 7 | 0 | 0 | 0 | 7 |
+| 40k | [Emperor's Children](armies/40k/emperor-s-children.md) | 0 | 0 | 0 | 0 | 0 | 0 |
+| 40k | [Genestealer Cults](armies/40k/genestealer-cults.md) | 40 | 0 | 0 | 0 | 0 | 40 |
+| 40k | [Leagues of Votann](armies/40k/leagues-of-votann.md) | 27 | 0 | 0 | 0 | 0 | 27 |
+| 40k | [Necrons](armies/40k/necrons.md) | 0 | 0 | 0 | 0 | 0 | 0 |
+| 40k | [Space Marines](armies/40k/space-marines.md) | 15 | 0 | 0 | 0 | 0 | 15 |
+| 40k | [T'au Empire](armies/40k/t-au-empire.md) | 15 | 0 | 0 | 0 | 0 | 15 |
+| 40k | [Thousand Sons](armies/40k/thousand-sons.md) | 0 | 0 | 0 | 0 | 0 | 0 |
+| 40k | [Tyranids](armies/40k/tyranids.md) | 32 | 0 | 0 | 0 | 0 | 32 |
+| 40k | [World Eaters](armies/40k/world-eaters.md) | 32 | 0 | 0 | 0 | 0 | 32 |
+| AoS | [Helsmiths of Hashut](armies/aos/helsmiths-of-hashut.md) | 0 | 0 | 0 | 0 | 16 | 16 |
+| AoS | [Idoneth Deepkin](armies/aos/idoneth-deepkin.md) | 0 | 17 | 0 | 0 | 0 | 17 |
+| AoS | [Ossiarch Bonereapers](armies/aos/ossiarch-bonereapers.md) | 0 | 0 | 27 | 0 | 0 | 27 |
+| AoS | [Seraphon](armies/aos/seraphon.md) | 0 | 0 | 0 | 15 | 0 | 15 |
+| AoS | [Skaven](armies/aos/skaven.md) | 24 | 24 | 26 | 0 | 0 | 74 |
+| AoS | [Stormcast Eternals](armies/aos/stormcast-eternals.md) | 24 | 0 | 0 | 0 | 0 | 24 |
+| AoS | [Sylvaneth](armies/aos/sylvaneth.md) | 0 | 0 | 10 | 0 | 0 | 10 |
+| Kill Team | [Kommandos](armies/kill-team/kommandos.md) | 10 | 0 | 0 | 0 | 0 | 10 |
+| Kill Team | [Plague Marines](armies/kill-team/plague-marines.md) | 0 | 7 | 0 | 0 | 0 | 7 |
 
 State columns count models.
