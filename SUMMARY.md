@@ -12,12 +12,12 @@
 
 | State | Units | Models |
 |---|---:|---:|
-| Unbuilt | 74 | 340 |
+| Unbuilt | 69 | 318 |
 | Built | 10 | 50 |
 | Primed | 13 | 63 |
 | Painted | 5 | 17 |
 | Not set | 0 | 0 |
-| **Total** | **102** | **470** |
+| **Total** | **97** | **448** |
 
 ## By army
 
@@ -26,9 +26,9 @@
 | 40k | [Orks (main army)](armies/40k/orks.md) | 39 | 0 | 0 | 2 | 0 | 41 |
 | 40k | [Aeldari](armies/40k/aeldari.md) | 33 | 0 | 0 | 0 | 0 | 33 |
 | 40k | [Astra Militarum](armies/40k/astra-militarum.md) | 22 | 0 | 0 | 0 | 0 | 22 |
-| 40k | [Chaos Daemons](armies/40k/chaos-daemons.md) | 0 | 0 | 0 | 0 | 0 | 0 |
+| 40k | [Chaos Daemons](armies/40k/chaos-daemons.md) | 1 | 0 | 0 | 0 | 0 | 1 |
 | 40k | [Chaos Knights](armies/40k/chaos-knights.md) | 0 | 0 | 0 | 0 | 0 | 0 |
-| 40k | [Chaos Space Marines](armies/40k/chaos-space-marines.md) | 23 | 0 | 0 | 0 | 0 | 23 |
+| 40k | [Chaos Space Marines (Kevin, not in totals)](armies/40k/chaos-space-marines.md) | 23 | 0 | 0 | 0 | 0 | 23 |
 | 40k | [Death Guard](armies/40k/death-guard.md) | 0 | 7 | 0 | 0 | 0 | 7 |
 | 40k | [Emperor's Children](armies/40k/emperor-s-children.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | 40k | [Genestealer Cults](armies/40k/genestealer-cults.md) | 40 | 0 | 0 | 0 | 0 | 40 |
@@ -50,3 +50,4 @@
 | Kill Team | [Plague Marines](armies/kill-team/plague-marines.md) | 0 | 7 | 0 | 0 | 0 | 7 |
 
 State columns count models.
+Armies marked "not in totals" belong to someone else and are left out of Everything above.
