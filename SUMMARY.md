@@ -3,17 +3,20 @@
 
 ## Current priorities
 
-No priorities set. Add rows to priorities.csv.
+| # | What | Goal | Due | Progress |
+|---:|---|---|---|---|
+| 1 | Helsmiths of Hashut (AoS) | Build and paint. For AdeptiCon 2027 (Apr 7-11) | Apr 7, 2027 | 0 of 16 models painted (14 unbuilt, 2 built) |
+| 2 | Ossiarch Bonereapers (AoS) | Paint. For AdeptiCon 2027 (Apr 7-11) | Apr 7, 2027 | 0 of 27 models painted (27 primed) |
 
 ## Everything
 
 | State | Units | Models |
 |---|---:|---:|
-| Unbuilt | 71 | 326 |
-| Built | 8 | 48 |
+| Unbuilt | 74 | 340 |
+| Built | 10 | 50 |
 | Primed | 13 | 63 |
 | Painted | 5 | 17 |
-| Not set | 5 | 16 |
+| Not set | 0 | 0 |
 | **Total** | **102** | **470** |
 
 ## By army
@@ -36,7 +39,7 @@ No priorities set. Add rows to priorities.csv.
 | 40k | [Thousand Sons](armies/40k/thousand-sons.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | 40k | [Tyranids](armies/40k/tyranids.md) | 32 | 0 | 0 | 0 | 0 | 32 |
 | 40k | [World Eaters](armies/40k/world-eaters.md) | 32 | 0 | 0 | 0 | 0 | 32 |
-| AoS | [Helsmiths of Hashut](armies/aos/helsmiths-of-hashut.md) | 0 | 0 | 0 | 0 | 16 | 16 |
+| AoS | [Helsmiths of Hashut](armies/aos/helsmiths-of-hashut.md) | 14 | 2 | 0 | 0 | 0 | 16 |
 | AoS | [Idoneth Deepkin](armies/aos/idoneth-deepkin.md) | 0 | 17 | 0 | 0 | 0 | 17 |
 | AoS | [Ossiarch Bonereapers](armies/aos/ossiarch-bonereapers.md) | 0 | 0 | 27 | 0 | 0 | 27 |
 | AoS | [Seraphon](armies/aos/seraphon.md) | 0 | 0 | 0 | 15 | 0 | 15 |

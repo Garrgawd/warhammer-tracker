@@ -27,7 +27,7 @@
     sys: "all",
     army: "all",
     state: "all",
-    scope: "all", // "all" | "spearhead" | "extras"
+    scope: pageKind === "aos" ? "spearhead" : "all", // "all" | "spearhead" | "extras"
     prio: "all",  // "all" | "only"
     owner: "show", // "show" | "hide"
     q: "",

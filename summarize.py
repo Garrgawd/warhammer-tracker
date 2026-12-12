@@ -399,7 +399,7 @@ HOME_META = {
     "title": "Pile of Potential",
     "nav": "All Forces",
     "eyebrow": "Warhammer Collection Archive",
-    "tagline": "Every miniature across Warhammer 40,000, Age of Sigmar, Kill Team, and Warcry — from grey plastic to painted.",
+    "tagline": "Every miniature across Warhammer 40,000, Age of Sigmar and Kill Team — from grey plastic to painted.",
     "theme": "theme-home",
     "hero_img": "assets/hero_home.jpg",
     "accent": "#cfa65a",
